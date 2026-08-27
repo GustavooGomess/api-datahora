@@ -1,0 +1,14 @@
+{
+  "name": "api-datahora",
+  "version": "1.0.0",
+  "description": "API simples que retorna data e hora atuais",
+  "main": "api.js",
+  "type": "module",
+  "scripts": {
+    "start": "node api.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
